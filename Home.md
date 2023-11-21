@@ -1,1 +1,3 @@
-Welcome to the PythonCommandReader wiki!
+# Welcome to the PythonCommandReader wiki!
+## Contents
+- [Installation](installation
