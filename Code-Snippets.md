@@ -46,7 +46,7 @@ def func_name(args: list): # Arguments must be (args: list) and nothing else
     return True # Is needed at the end of functions
 ```
 
-### Rich Install
+### Rich Install {ci}
 ```bash
 pip install rich
 ```
