@@ -1,4 +1,4 @@
 # Welcome to the PythonCommandReader wiki!
 ## Contents
-- [Installation](installation)
+- [Installation](setup)
 - [Code Snippets](code-snippets)
