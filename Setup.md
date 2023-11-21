@@ -1,5 +1,8 @@
 # Setup
 
+## Requirements
+- Rich (installed via pip[code-snippets/#rich_install])
+
 ## Installation
 - Clone this repo into your project folder
 - Rename it to 'command'
